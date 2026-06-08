@@ -1,0 +1,17 @@
+{
+  "name": "ai-daily",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "dev": "pnpm --filter @ai-daily/shared build && turbo dev --parallel",
+    "build": "turbo build",
+    "typecheck": "pnpm --filter @ai-daily/shared build && turbo typecheck",
+    "collect": "pnpm --filter @ai-daily/shared build && pnpm --filter @ai-daily/collector collect",
+    "lint": "turbo lint"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.4",
+    "typescript": "^5.8.3"
+  }
+}

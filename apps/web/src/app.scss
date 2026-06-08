@@ -1,0 +1,15 @@
+@import "@ai-daily/theme/tokens.css";
+
+page {
+  min-height: 100%;
+  background: var(--ai-color-canvas);
+  color: var(--ai-color-ink);
+  font-family: var(--ai-font-serif);
+}
+
+view,
+text,
+input,
+scroll-view {
+  box-sizing: border-box;
+}

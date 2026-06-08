@@ -1,0 +1,68 @@
+:root,
+page {
+  --ai-font-serif: ui-serif, Georgia, "Times New Roman", serif;
+
+  --ai-color-canvas: #f4f0e8;
+  --ai-color-admin-canvas: #ece7dd;
+  --ai-color-surface: #fffaf0;
+  --ai-color-surface-soft: #fffdf8;
+  --ai-color-surface-success: #f3fbef;
+  --ai-color-surface-success-muted: #e6f5d6;
+  --ai-color-surface-error: #fff4f0;
+  --ai-color-chip: #eee3cf;
+  --ai-color-white-rgb: 255, 255, 255;
+  --ai-color-surface-rgb: 255, 250, 240;
+  --ai-color-surface-soft-rgb: 255, 253, 248;
+
+  --ai-color-text: #171717;
+  --ai-color-text-strong: #141414;
+  --ai-color-ink: #151719;
+  --ai-color-ink-rgb: 21, 23, 25;
+  --ai-color-text-rgb: 23, 23, 23;
+  --ai-color-on-dark-rgb: 247, 241, 223;
+  --ai-color-text-muted: #5d5a54;
+  --ai-color-text-subtle: #746d62;
+  --ai-color-text-soft: #7c766d;
+  --ai-color-label: #5c5549;
+  --ai-color-panel-text: #302c25;
+  --ai-color-intro: #61594d;
+  --ai-color-stat-label: #6e6558;
+  --ai-color-modal-note: #766d5f;
+  --ai-color-meta: #756c5e;
+  --ai-color-subtitle: #65615a;
+  --ai-color-pill-text: #514d46;
+  --ai-color-dot: #b8aa94;
+  --ai-color-chip-text: #6a5839;
+  --ai-color-favorite-text: #493f32;
+  --ai-color-on-dark: #f7f1df;
+  --ai-color-on-dark-strong: #f8f2e2;
+
+  --ai-color-border: #cbbda4;
+  --ai-color-border-soft: #d7cbb7;
+  --ai-color-border-muted: #d6c8b1;
+  --ai-color-border-strong: #171717;
+  --ai-color-border-panel: #dfd1b8;
+  --ai-color-border-message: #d8cab2;
+  --ai-color-border-light: #e0d3bd;
+  --ai-color-favorite-border: #d2c1a4;
+  --ai-color-empty-border: #c8b89b;
+  --ai-color-border-error: #e1b9ad;
+  --ai-color-border-success: #bcd4ba;
+
+  --ai-color-primary: #9b3d2b;
+  --ai-color-primary-soft: #9b5f26;
+  --ai-color-success: #1e6b4f;
+  --ai-color-success-text: #1e5d43;
+  --ai-color-warning: #f0c95b;
+  --ai-color-info: #54748c;
+  --ai-color-error: #8b2f22;
+
+  --ai-shadow-card: 0 10px 22px rgba(80, 62, 38, 0.08);
+  --ai-shadow-message: 0 14px 34px rgba(33, 29, 22, 0.18);
+  --ai-shadow-hero: 0 18px 32px rgba(21, 23, 25, 0.18);
+  --ai-shadow-modal: 0 24px 60px rgba(23, 23, 23, 0.28);
+
+  --ai-radius-sm: 6px;
+  --ai-radius-md: 8px;
+  --ai-radius-pill: 999px;
+}

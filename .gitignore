@@ -1,0 +1,9 @@
+node_modules
+dist
+.turbo
+.swc
+**/.swc
+.DS_Store
+.env
+data/*.sqlite
+data/*.sqlite-*
